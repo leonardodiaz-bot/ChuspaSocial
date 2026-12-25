@@ -34,7 +34,6 @@ Se crearon los cursos INS-A e INS-B y las cuentas `docente_ins`, `estudiante_a` 
 orden del checklist y guarda la captura y el texto de cada página. La depuración estaba en
 nivel DESARROLLADOR.
 
-
 ## Resultados de ejecución
 
 ### MariaDB 10.11.10
