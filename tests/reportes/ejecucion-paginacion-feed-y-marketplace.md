@@ -46,7 +46,6 @@ muestra la mediana.
 | `marketplace.php?tab=courses&page=0` | 244 ms | 668 ms |
 | `marketplace.php?tab=courses&page=2` | 205 ms | 567 ms |
 
-
 ## Resultados de ejecución
 
 | ID | Resultado real | Estado (Pasa/Falla/Bloqueado) | Evidencia | Bug (#) |
